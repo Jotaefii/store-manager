@@ -1,0 +1,38 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Entrar | Loja da May</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="login">
+        <form class="card" id="f">
+            <div class="logo" style="padding:0 0 4px">Loja da May</div>
+            <p class="sub">Entre para acessar o painel administrativo.</p>
+            <div id="demo" class="banner" hidden>Modo de exemplo: nenhum endpoint de login configurado. Qualquer dado
+                entra.</div>
+            <label for="e">E-mail</label><input id="e" type="email" required autocomplete="username"><label
+                for="s">Senha</label><input id="s" type="password" required autocomplete="current-password">
+            <div class="err" id="m"></div><button class="btn" style="width:100%;margin-top:8px" id="b">Entrar</button>
+        </form>
+    </div>
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script>
+        if (Api.token()) location.replace("index.html");
+        if (Api.usaExemplo("login")) demo.hidden = false;
+        f.onsubmit = async ev => {
+            ev.preventDefault(); b.disabled = true; b.textContent = "Entrando..."; m.textContent = "";
+            try {
+                let tk = "demo"; if (!Api.usaExemplo("login")) { const r = await Api.req("login", "POST", { email: e.value, password: s.value }); tk = r.token; if (!tk) throw new Error("Resposta sem token") }
+                sessionStorage.setItem("token", tk); location.replace("index.html")
+            } catch (x) { m.textContent = "Não foi possível entrar: " + x.message; b.disabled = false; b.textContent = "Entrar" }
+        };
+    </script>
+</body>
+
+</html>
