@@ -4,6 +4,7 @@ import com.jotaefi.crud.dto.request.EmployeeCreateDTO;
 import com.jotaefi.crud.dto.request.EmployeeStatusUpdateDTO;
 import com.jotaefi.crud.dto.request.EmployeeUpdateDTO;
 import com.jotaefi.crud.dto.response.EmployeeResponseDTO;
+import com.jotaefi.crud.dto.response.EmployeeSummaryDTO;
 import com.jotaefi.crud.enums.UserStatus;
 import com.jotaefi.crud.service.EmployeeService;
 import io.swagger.v3.oas.annotations.Operation;
@@ -133,5 +134,12 @@ public class EmployeeController {
     })
     public ResponseEntity<EmployeeResponseDTO> updateStatus(@RequestBody @Valid EmployeeStatusUpdateDTO request, @PathVariable Long id) {
         return ResponseEntity.ok(employeeService.updateStatusEmployee(request, id));
+    }
+
+    @GetMapping("/summary")
+    @PreAuthorize("hasRole('ADMIN')")
+    @Operation(summary = "Resumo dos funcionários", description = "Retorna a quantidade total de funcionários por status.")
+    public ResponseEntity<EmployeeSummaryDTO> getSummary() {
+        return ResponseEntity.ok(employeeService.getSummary());
     }
 }

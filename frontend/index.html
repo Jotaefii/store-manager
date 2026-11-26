@@ -1,36 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Loja May | Login</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Loja da May</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <main class="login-container">
-        <div class="login-card">
-
-            <h1> Loja da May </h1>
-            <p class="subtitle"> Entre na sua conta </p>
-
-            <form id="login-form">
-                <div class="form-group">
-                    <label for="email"> E-mail </label>
-                    <input type="email" id="email" placeholder="seuemail@loja.com" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="password"> Senha </label>
-                    <input type="password" id="password" placeholder="Digite sua senha" required>
-                </div>
-
-                <button type="submit"> Entrar </button>
-                <p id="message" role="status"></p>
-                
-            </form>
-            <script src="script.js"></script>
+    <nav class="side" id="side">
+        <div class="logo">Loja da May</div>
+        <a href="#dashboard">Dashboard</a><a href="#funcionarios">Funcionários</a><a href="#departamentos">Departamentos</a><a href="#cartoes">Remuneração</a><a href="#historico">Histórico de status</a><a
+            href="#perfil">Meu perfil</a><a href="#" class="sair" id="sair">Sair</a>
+    </nav>
+    <main>
+        <div class="top"><button onclick="side.classList.toggle('open')" aria-label="Menu">☰</button><b>Loja da May</b>
+        </div>
+        <div id="view">
+            <div class="load">Carregando...</div>
         </div>
     </main>
-
+    <div id="toast" aria-live="polite"></div>
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
 </body>
+
 </html>

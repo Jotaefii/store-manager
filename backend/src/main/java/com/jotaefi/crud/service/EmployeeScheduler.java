@@ -27,7 +27,7 @@ public class EmployeeScheduler {
     }
 
     @Transactional
-    private void checkVacations() {
+    protected void checkVacations() {
         LocalDateTime limit = LocalDateTime.now().minusMinutes(5);
 
         List<UserStatusHistory> histories = userStatusHistoryRepository.findByNewStatusAndChangeAtBefore(UserStatus.FERIAS, limit);

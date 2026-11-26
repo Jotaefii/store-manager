@@ -7,6 +7,7 @@ public record AdminProfileResponseDTO(
         String name,
         String email,
         LocalDateTime registrationDate,
-        String timeAtCompany
+        String timeAtCompany,
+        String role
 ) implements ProfileResponse {
 }

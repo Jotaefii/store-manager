@@ -4,6 +4,7 @@ import com.jotaefi.crud.dto.request.EmployeeCreateDTO;
 import com.jotaefi.crud.dto.request.EmployeeStatusUpdateDTO;
 import com.jotaefi.crud.dto.request.EmployeeUpdateDTO;
 import com.jotaefi.crud.dto.response.EmployeeResponseDTO;
+import com.jotaefi.crud.dto.response.EmployeeSummaryDTO;
 import com.jotaefi.crud.entity.*;
 import com.jotaefi.crud.enums.UserStatus;
 import com.jotaefi.crud.exception.ConflictException;
@@ -85,15 +86,13 @@ public class EmployeeService {
     @Transactional(readOnly = true)
     public Page<EmployeeResponseDTO> findAll(Pageable pageable) {
 
-        List<UserStatus> statuses = List.of(UserStatus.ATIVO, UserStatus.FERIAS);
-
         Pageable sortedPageable = PageRequest.of(
                 pageable.getPageNumber(),
                 pageable.getPageSize(),
                 Sort.by(Sort.Direction.ASC, "user.name")
         );
 
-        return employeeRepository.findByStatusIn(statuses, sortedPageable)
+        return employeeRepository.findAll(sortedPageable)
                 .map(this::toResponse);
     }
 
@@ -170,7 +169,7 @@ public class EmployeeService {
         return toResponse(employee);
     }
 
-    @Transactional(readOnly = true)
+    @Transactional
     public EmployeeResponseDTO updateStatusEmployee(EmployeeStatusUpdateDTO request, Long employeeId) {
         EmployeeEntity employee = employeeRepository.findById(employeeId)
                 .orElseThrow(() -> new NotFoundException("Funcionário não encontrado"));
@@ -218,6 +217,16 @@ public class EmployeeService {
         employeeRepository.save(employee);
 
         return toResponse(employee);
+    }
+
+    @Transactional(readOnly = true)
+    public EmployeeSummaryDTO getSummary() {
+        return new EmployeeSummaryDTO(
+                employeeRepository.count(),
+                employeeRepository.countByStatus(UserStatus.ATIVO),
+                employeeRepository.countByStatus(UserStatus.FERIAS),
+                employeeRepository.countByStatus(UserStatus.DESLIGADO)
+        );
     }
 
     private EmployeeResponseDTO toResponse(EmployeeEntity employee) {

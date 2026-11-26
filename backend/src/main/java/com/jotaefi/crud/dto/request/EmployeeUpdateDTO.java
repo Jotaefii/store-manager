@@ -1,15 +1,17 @@
 package com.jotaefi.crud.dto.request;
 
-import jakarta.validation.constraints.Pattern;
+import jakarta.validation.constraints.*;
 
 public record EmployeeUpdateDTO(
-        @Pattern(regexp = ".*\\S.*", message = "Nome é obrigatorio")
+        @NotBlank(message = "O nome é obrigatório.")
         String name,
 
-        @Pattern(regexp = ".*\\S.*", message = "Email é obrigatorio")
+        @NotBlank(message = "O e-mail é obrigatório.")
+        @Email(message = "Informe um e-mail válido.")
         String email,
 
-        @Pattern(regexp = ".*\\S.*", message = "Id do departamento é obrigatorio")
+        @NotNull(message = "O departamento é obrigatório.")
+        @Positive(message = "O ID do departamento deve ser positivo.")
         Long departmentId
 ) {
 }

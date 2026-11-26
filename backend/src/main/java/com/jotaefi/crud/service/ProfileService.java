@@ -47,7 +47,8 @@ public class ProfileService {
                     user.getName(),
                     user.getEmail(),
                     user.getRegistrationDate(),
-                    timeAtCompany
+                    timeAtCompany,
+                    "Administrador"
             );
         }
 

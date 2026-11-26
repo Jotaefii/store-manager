@@ -40,6 +40,7 @@ public class TokenProvider {
             return true;
         }
         catch (Exception e) {
+            e.printStackTrace();
             return false;
         }
     }

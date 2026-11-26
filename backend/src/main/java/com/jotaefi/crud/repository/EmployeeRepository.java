@@ -15,9 +15,6 @@ import java.util.Optional;
 public interface EmployeeRepository extends JpaRepository<EmployeeEntity, Long> {
 
     @EntityGraph(attributePaths = {"user", "card", "department"})
-    Page<EmployeeEntity> findByStatusIn(Collection<UserStatus> statuses, Pageable pageable);
-
-    @EntityGraph(attributePaths = {"user", "card", "department"})
     Page<EmployeeEntity> findByDepartmentIdAndStatusIn(Long departmentId, Collection<UserStatus> statuses, Pageable pageable);
 
     @EntityGraph(attributePaths = {"user", "card", "department"})
@@ -28,4 +25,6 @@ public interface EmployeeRepository extends JpaRepository<EmployeeEntity, Long> 
 
     @EntityGraph(attributePaths = {"user", "card", "department"})
     Optional<EmployeeEntity> findByUserId(Long userId);
+
+    Long countByStatus(UserStatus status);
 }

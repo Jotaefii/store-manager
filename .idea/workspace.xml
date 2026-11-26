@@ -4,7 +4,99 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="495827a3-abc4-4505-bffd-41cf4bbefefe" name="Changes" comment="adiciona front end ao projeto, tela de login" />
+    <list default="true" id="495827a3-abc4-4505-bffd-41cf4bbefefe" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/controller/UserStatusHistoryController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/response/EmployeeSummaryDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/response/UserStatusHistoryResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/UserStatusHistoryService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/controller/CardController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/controller/CardController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/controller/DepartmentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/controller/DepartmentController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/controller/EmployeeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/controller/EmployeeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/request/DepartmentUpdateDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/request/DepartmentUpdateDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/request/EmployeeCreateDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/request/EmployeeCreateDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/request/EmployeeUpdateDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/request/EmployeeUpdateDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/response/AdminProfileResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/response/AdminProfileResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/response/DepartmentResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/dto/response/DepartmentResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/entity/DepartmentEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/entity/DepartmentEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/repository/EmployeeRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/repository/EmployeeRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/security/TokenProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/security/TokenProvider.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/CardService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/CardService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/DepartmentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/DepartmentService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/EmployeeScheduler.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/EmployeeScheduler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/EmployeeService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/EmployeeService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/ProfileService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/jotaefi/crud/service/ProfileService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V4__create_departments.sql" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V4__create_departments.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/CrudApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/CrudApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/config/OpenApiConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/config/OpenApiConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/config/SecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/config/SecurityConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/controller/AuthenticatorController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/controller/AuthenticatorController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/controller/CardController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/controller/CardController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/controller/DepartmentController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/controller/DepartmentController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/controller/EmployeeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/controller/EmployeeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/controller/ProfileController.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/controller/ProfileController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/CardCreateDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/CardCreateDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/CardUpdateDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/CardUpdateDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/DepartmentCreateDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/DepartmentCreateDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/DepartmentUpdateDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/DepartmentUpdateDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/EmployeeCreateDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/EmployeeCreateDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/EmployeeStatusUpdateDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/EmployeeStatusUpdateDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/EmployeeUpdateDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/EmployeeUpdateDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/LoginRequestDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/request/LoginRequestDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/AdminProfileResponseDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/AdminProfileResponseDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/CardResponseDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/CardResponseDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/CardSummaryDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/CardSummaryDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/DepartmentResponseDTO$DepartmentResponseDTOBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/DepartmentResponseDTO$DepartmentResponseDTOBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/DepartmentResponseDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/DepartmentResponseDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/EmployeeProfileResponseDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/EmployeeProfileResponseDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/EmployeeResponseDTO$EmployeeResponseDTOBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/EmployeeResponseDTO$EmployeeResponseDTOBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/EmployeeResponseDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/EmployeeResponseDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/ErrorResponseDTO$ErrorResponseDTOBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/ErrorResponseDTO$ErrorResponseDTOBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/ErrorResponseDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/ErrorResponseDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/TokenResponseDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/dto/response/TokenResponseDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/CardsEntity$CardsEntityBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/CardsEntity$CardsEntityBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/CardsEntity.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/CardsEntity.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/DepartmentEntity$DepartmentEntityBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/DepartmentEntity$DepartmentEntityBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/DepartmentEntity.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/DepartmentEntity.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/EmployeeEntity$EmployeeEntityBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/EmployeeEntity$EmployeeEntityBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/EmployeeEntity.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/EmployeeEntity.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/RolesEntity$RolesEntityBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/RolesEntity$RolesEntityBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/RolesEntity.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/RolesEntity.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/UserStatusHistory.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/UserStatusHistory.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/UsersEntity$UsersEntityBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/UsersEntity$UsersEntityBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/UsersEntity.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/entity/UsersEntity.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/enums/UserStatus.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/enums/UserStatus.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/BadRequestException.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/BadRequestException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/ConflictException.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/ConflictException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/EmployeeAlreadyTurnedOffException.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/EmployeeAlreadyTurnedOffException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/GlobalExceptionHandle.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/GlobalExceptionHandle.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/InvalidStatusException.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/InvalidStatusException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/NotFoundException.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/exception/NotFoundException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/CardRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/CardRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/DepartmentRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/DepartmentRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/EmployeeRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/EmployeeRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/RolesRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/RolesRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/UserRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/UserRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/UserStatusHistoryRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/repository/UserStatusHistoryRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/security/AuthenticatorService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/security/AuthenticatorService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/security/CustomUserDetailsService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/security/CustomUserDetailsService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/security/JwtAuthenticatorFilter.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/security/JwtAuthenticatorFilter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/security/TokenProvider.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/security/TokenProvider.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/service/CardService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/service/CardService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/service/DepartmentService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/service/DepartmentService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/service/EmployeeScheduler.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/service/EmployeeScheduler.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/service/EmployeeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/service/EmployeeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/service/ProfileService.class" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/com/jotaefi/crud/service/ProfileService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/target/classes/db/migration/V4__create_departments.sql" beforeDir="false" afterPath="$PROJECT_DIR$/backend/target/classes/db/migration/V4__create_departments.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/pages/dashboard.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/script.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/style.css" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -21,8 +113,8 @@
         <option value="Enum" />
         <option value="Exception" />
         <option value="Interface" />
-        <option value="Class" />
         <option value="Record" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -53,6 +145,65 @@
       </MavenGeneralSettings>
     </option>
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0001073046339004" />
+      <entry key="S2" value="1.1017781809611185" />
+      <entry key="S5" value="1.4016720548280948" />
+      <entry key="S10" value="1.660539529270952" />
+      <entry key="S30" value="2.16141701626482" />
+      <entry key="S60" value="2.559500189955326" />
+      <entry key="M2" value="3.519931777456351" />
+      <entry key="M5" value="6.679508273262357" />
+      <entry key="M10" value="10.864406842923971" />
+      <entry key="M15" value="14.131458986593305" />
+      <entry key="M30" value="20.406790636906262" />
+      <entry key="H1" value="26.183279039755025" />
+      <entry key="H2" value="30.390489045242653" />
+      <entry key="H4" value="32.98553282269138" />
+      <entry key="D1" value="35.46490115307258" />
+      <entry key="W1" value="35.92270524991779" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.1254406610891488E-21" />
+      <entry key="MS500" value="6.460476042939039E-5" />
+      <entry key="S2" value="0.08965387430820337" />
+      <entry key="S5" value="0.3843456741635074" />
+      <entry key="S10" value="0.6743910714712935" />
+      <entry key="S30" value="1.238558924104273" />
+      <entry key="S60" value="1.6314007940605606" />
+      <entry key="M2" value="2.3740472877523793" />
+      <entry key="M5" value="4.119690649651982" />
+      <entry key="M10" value="5.944793736882222" />
+      <entry key="M15" value="7.2839953714646155" />
+      <entry key="M30" value="9.908640364778385" />
+      <entry key="H1" value="12.449972797588426" />
+      <entry key="H2" value="14.369812121704035" />
+      <entry key="H4" value="15.577711549759751" />
+      <entry key="D1" value="16.746153940602873" />
+      <entry key="W1" value="16.963297211677773" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.7955364837549187" />
+      <entry key="MS500" value="0.955368212605536" />
+      <entry key="S2" value="1.1457102216825412" />
+      <entry key="S5" value="1.7194338907391948" />
+      <entry key="S10" value="2.2660101414195877" />
+      <entry key="S30" value="3.3175146802412634" />
+      <entry key="S60" value="4.122171316974839" />
+      <entry key="M2" value="5.840238642516088" />
+      <entry key="M5" value="10.75951684888833" />
+      <entry key="M10" value="16.776142694406417" />
+      <entry key="M15" value="21.38583972818277" />
+      <entry key="M30" value="30.293314360235904" />
+      <entry key="H1" value="38.61900238478578" />
+      <entry key="H2" value="44.75207452848125" />
+      <entry key="H4" value="48.55880248444283" />
+      <entry key="D1" value="52.21026364621912" />
+      <entry key="W1" value="52.88588806570999" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
   &quot;fromUser&quot;: false
@@ -65,28 +216,37 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHELLCHECK.PATH": "/home/jotaefi/.local/share/JetBrains/IntelliJIdea2026.2/Shell Script/shellcheck",
-    "Spring Boot.CrudApplication.executor": "Run",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/jotaefi/Documentos/java/2026/basic-crud/backend/pom.xml",
-    "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.jshint": "",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHELLCHECK.PATH&quot;: &quot;/home/jotaefi/.local/share/JetBrains/IntelliJIdea2026.2/Shell Script/shellcheck&quot;,
+    &quot;Spring Boot.CrudApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/JF/Documents/java/projetos/StoreManager&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
@@ -128,8 +288,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
       </set>
     </attachedChunks>
   </component>

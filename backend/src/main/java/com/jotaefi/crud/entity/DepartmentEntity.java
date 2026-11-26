@@ -1,5 +1,9 @@
 package com.jotaefi.crud.entity;
 
+import java.time.LocalDateTime;
+
+import org.hibernate.annotations.CreationTimestamp;
+
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -18,4 +22,8 @@ public class DepartmentEntity {
 
     @Column(nullable = false, unique = true)
     private String name;
+
+    @CreationTimestamp
+    @Column(name = "created_at", nullable = false, updatable = false)
+    private LocalDateTime createdAt;
 }

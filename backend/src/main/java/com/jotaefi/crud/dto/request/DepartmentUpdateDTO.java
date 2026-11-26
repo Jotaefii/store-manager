@@ -1,9 +1,9 @@
 package com.jotaefi.crud.dto.request;
 
-import jakarta.validation.constraints.Pattern;
+import jakarta.validation.constraints.NotBlank;
 
 public record DepartmentUpdateDTO(
-        @Pattern(regexp = ".*\\S.*", message = "Nome é obrigatorio")
+        @NotBlank(message = "O nome é obrigatório.")
         String name
 ) {
 }

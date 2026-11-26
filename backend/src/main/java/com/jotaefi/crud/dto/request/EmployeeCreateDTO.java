@@ -3,8 +3,6 @@ package com.jotaefi.crud.dto.request;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.*;
 
-import java.math.BigDecimal;
-
 public record EmployeeCreateDTO(
         @NotBlank(message = "Nome é obrigatório")
         String name,

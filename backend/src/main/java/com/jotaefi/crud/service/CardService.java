@@ -6,6 +6,11 @@ import com.jotaefi.crud.entity.CardsEntity;
 import com.jotaefi.crud.exception.NotFoundException;
 import com.jotaefi.crud.repository.CardRepository;
 import lombok.RequiredArgsConstructor;
+
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -29,6 +34,26 @@ public class CardService {
                 card.getHealthAssistence()
         );
     }
+
+    public Page<CardResponseDTO> findAllCards(Pageable pageable) {
+
+    Pageable sortedPageable = PageRequest.of(
+            pageable.getPageNumber(),
+            pageable.getPageSize(),
+            Sort.by(Sort.Direction.ASC, "employee.user.name")
+    );
+
+    Page<CardsEntity> cards = cardRepository.findAll(sortedPageable);
+
+    return cards.map(card -> new CardResponseDTO(
+            card.getId(),
+            card.getEmployee().getUser().getName(),
+            card.getSalary(),
+            card.getFoodAid(),
+            card.getTransportationAid(),
+            card.getHealthAssistence()
+    ));
+}
 
     @Transactional
     public CardResponseDTO updateCard(CardUpdateDTO request, Long employeeId) {

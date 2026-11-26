@@ -15,8 +15,8 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
-
-import java.util.List;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 
 @RestController
 @RequestMapping("/departments")
@@ -48,8 +48,8 @@ public class DepartmentController {
             @ApiResponse(responseCode = "401", description = "Usuário não autenticado."),
             @ApiResponse(responseCode = "403", description = "Usuário sem permissão de administrador.")
     })
-    public ResponseEntity<List<DepartmentResponseDTO>> findAllDepartments() {
-        return ResponseEntity.ok(departmentService.findAllDepartments());
+    public ResponseEntity<Page<DepartmentResponseDTO>> findAll(Pageable pageable) {
+    return ResponseEntity.ok(departmentService.findAll(pageable));
     }
 
     @PutMapping("/{departmentId}")

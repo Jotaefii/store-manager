@@ -7,6 +7,11 @@ import com.jotaefi.crud.entity.DepartmentEntity;
 import com.jotaefi.crud.exception.NotFoundException;
 import com.jotaefi.crud.repository.DepartmentRepository;
 import lombok.RequiredArgsConstructor;
+
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -30,14 +35,20 @@ public class DepartmentService {
                 .build();
     }
 
-    public List<DepartmentResponseDTO> findAllDepartments() {
-        return departmentRepository.findAllByOrderByIdAsc().stream()
-                .map(d -> new DepartmentResponseDTO(
-                        d.getId(),
-                        d.getName()
-                ))
-                .toList();
-    }
+    public Page<DepartmentResponseDTO> findAll(Pageable pageable) {
+    Pageable sortedPageable = PageRequest.of(
+            pageable.getPageNumber(),
+            pageable.getPageSize(),
+            Sort.by(Sort.Direction.ASC, "name")
+    );
+
+    return departmentRepository.findAll(sortedPageable)
+            .map(department -> new DepartmentResponseDTO(
+                    department.getId(),
+                    department.getName(),
+                    department.getCreatedAt()
+            ));
+}
 
     @Transactional
     public DepartmentResponseDTO updateDepartment(DepartmentUpdateDTO departmentUpdateDTO,Long departmentId) {

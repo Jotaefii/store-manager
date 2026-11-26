@@ -3,9 +3,9 @@ spring:
     name: crud
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/store_manager
-    username: ${DATABASE_USERNAME}
-    password: ${DATABASE_PASSWORD}
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
 
   jpa:
     hibernate:

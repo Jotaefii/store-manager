@@ -13,6 +13,8 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 
 @RestController
 @RequestMapping("/cards")
@@ -34,6 +36,18 @@ public class CardController {
     })
     public ResponseEntity<CardResponseDTO> findCardByEmployeeId(@PathVariable Long id) {
         return ResponseEntity.ok(cardService.findCardByEmployeeId(id));
+    }
+
+    @GetMapping
+    @PreAuthorize("hasRole('ADMIN')")
+    @Operation(summary = "Listar carteiras", description = "Retorna uma lista paginada de todas as carteiras dos funcionários.")
+    @ApiResponses(value = {
+            @ApiResponse(responseCode = "200", description = "Carteiras retornadas com sucesso."),
+            @ApiResponse(responseCode = "401", description = "Usuário não autenticado."),
+            @ApiResponse(responseCode = "403", description = "Usuário sem permissão de administrador.")
+    })
+    public Page<CardResponseDTO> findAllCards(Pageable pageable) {
+        return cardService.findAllCards(pageable);
     }
 
     @PatchMapping("/{userId}")
