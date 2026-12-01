@@ -18,6 +18,7 @@ out/
 
 # VS Code
 .vscode/
+.idea/
 
 # Logs
 *.log
