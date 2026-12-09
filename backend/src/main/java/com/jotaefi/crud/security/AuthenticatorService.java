@@ -25,7 +25,13 @@ public class AuthenticatorService {
             Authentication auth = authenticationManager.authenticate(new UsernamePasswordAuthenticationToken(request.email(), request.password()));
             String token = tokenProvider.generateToken(auth);
 
-            return new TokenResponseDTO(token, expiration);
+            String role = auth.getAuthorities()
+                    .stream()
+                    .findFirst()
+                    .orElseThrow()
+                    .getAuthority();
+
+            return new TokenResponseDTO(token,role,expiration);
         }
         catch (BadCredentialsException e) {
             throw new BadRequestException("Credenciais inválidas");

@@ -58,6 +58,7 @@ public class GlobalExceptionHandle {
         return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
     }
 
+    // Trata exceção de quando um funcionario está desligado
     @ExceptionHandler(EmployeeAlreadyTurnedOffException.class)
     public ResponseEntity<ErrorResponseDTO> HandleInvalidStatusException(EmployeeAlreadyTurnedOffException e) {
         ErrorResponseDTO response = ErrorResponseDTO.builder()
@@ -89,5 +90,16 @@ public class GlobalExceptionHandle {
                 .build();
 
         return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
+    }
+
+    @ExceptionHandler(RateLimitException.class)
+    public ResponseEntity<ErrorResponseDTO> HandleRateLimitException(RateLimitException e) {
+        ErrorResponseDTO response = ErrorResponseDTO.builder()
+                .message(e.getMessage())
+                .status(HttpStatus.TOO_MANY_REQUESTS.value())
+                .errors(Map.of())
+                .build();
+
+        return ResponseEntity.status(HttpStatus.TOO_MANY_REQUESTS).body(response);
     }
 }
