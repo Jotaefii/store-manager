@@ -1,0 +1,308 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #f1f2f7;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+
+/* CONTAINER PRINCIPAL */
+
+.login-container {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 650px;
+
+    background-color: #ffffff;
+
+    display: flex;
+
+    border-radius: 24px;
+    overflow: hidden;
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+}
+
+
+/* PAINEL ESQUERDO */
+
+.login-banner {
+    width: 55%;
+
+    padding: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-header {
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(135deg, #3546cc, #6875ff);
+
+    border-radius: 65px;
+
+    padding: 40px 70px;
+
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    overflow: hidden;
+}
+
+.banner-header h2 {
+    font-size: 30px;
+    line-height: 1.25;
+    margin-bottom: 15px;
+    max-width: 350px;
+}
+
+.banner-header p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #e0e5ff;
+    max-width: 350px;
+}
+
+.banner-illustration {
+    width: 100%;
+    max-height: 450px;
+
+    object-fit: contain;
+
+    margin-top: auto;
+    align-self: center;
+}
+
+
+/* PAINEL DIREITO */
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin-bottom: 35px;
+}
+
+.brand-logo {
+    width: 48px;
+    height: 48px;
+
+    background-color: #5965f5;
+    color: #ffffff;
+
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.brand span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #172554;
+}
+
+.login-form {
+    width: 50%;
+
+    padding: 60px 55px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.login-header h2 {
+    font-size: 32px;
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.login-header p {
+    color: #888888;
+    font-size: 15px;
+}
+
+
+/* FORMULÁRIO */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #334155;
+
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 65px;
+
+    padding: 0 18px;
+
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+
+    background-color: #f8f9fc;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #5965f5;
+    background-color: #ffffff;
+
+    box-shadow: 0 0 0 3px rgba(89, 101, 245, 0.12);
+}
+
+.form-group input::placeholder {
+    color: #a0a0a0;
+}
+
+
+/*  BOTÃO DE LOGIN */
+
+#loginButton {
+    width: 100%;
+    height: 65px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #4f5ff0, #6875ff);
+
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#loginButton:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 20px rgba(79, 95, 240, 0.25);
+}
+
+
+/* MENSAGEM DE ERRO */
+
+.error-message {
+    color: #dc2626;
+    font-size: 13px;
+
+    margin-top: 15px;
+    text-align: left;
+}
+
+.login-container {
+    position: relative;
+    isolation: isolate;
+}
+
+/* BRILHO NO CANTO SUPERIOR DIREITO */
+.login-container::after {
+    content: "";
+
+    position: absolute;
+    top: -80px;
+    right: -70px;
+
+    width: 280px;
+    height: 280px;
+
+    background: #9b92ff;
+    filter: blur(85px);
+
+    opacity: 0.45;
+    border-radius: 50%;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .login-container {
+        max-width: 500px;
+        min-height: auto;
+    }
+
+    .login-banner {
+        display: none;
+    }
+
+    .login-form-container {
+        width: 100%;
+        padding: 50px 35px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .login-form-container {
+        padding: 40px 22px;
+    }
+
+    .login-header h1 {
+        font-size: 27px;
+    }
+}

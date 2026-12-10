@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/login.css" />
+    <title>Login | StoreManager</title>
+  </head>
+  <body>
+    <main class="login-container">
+      <!-- Painel de apresentação -->
+      <section class="login-banner">
+        <header class="banner-header">
+          <h2>Simplifique a gestão da sua loja</h2>
+          <p>
+            Gerencie funcionários, departamentos e informações da sua empresa em
+            um só lugar
+          </p>
+          <img
+            src="../assets/img/ilustracao3d.png"
+            alt="Ilustração 3D do login"
+            class="banner-illustration"
+          />
+        </header>
+      </section>
+
+      <!-- Painel de autenticação -->
+      <section class="login-form">
+        <div class="brand">
+          <div class="brand-logo">SM</div>
+
+          <span>StoreManager</span>
+        </div>
+
+        <header class="login-header">
+          <h2>Bem-vindo de volta!</h2>
+          <p>Entre na sua conta para continuar</p>
+        </header>
+
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Digite seu email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Senha</label>
+            <input
+              type="password"
+              id="password"
+              name="email"
+              placeholder="Digite sua senha"
+            />
+          </div>
+
+          <button type="submit" id="loginButton">Entrar</button>
+          <p id="errorMessage" class="error-message"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="../js/login.js"></script>
+  </body>
+</html>
