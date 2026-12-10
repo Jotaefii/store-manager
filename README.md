@@ -1,106 +1,23 @@
-# JF Concept — Sistema de Gestão de Funcionários
-
 ![Dashboard JF Concept](./docs/card-inicial.png)
 
-Um sistema Full Stack desenvolvido para simular a gestão de funcionários de uma empresa, com foco na organização de informações, controle de acesso e acompanhamento de dados por meio de um dashboard.
+**Um sistema Full Stack desenvolvido para simular a gestão de funcionários de uma empresa, com foco na organização de informações, controle de acesso e acompanhamento de dados por meio de um dashboard.**
 
-O projeto foi desenvolvido como parte da minha evolução nos estudos de desenvolvimento Full Stack, colocando em prática conceitos de desenvolvimento Back-end, Front-end, APIs REST e banco de dados.
+<div align="center">
 
-## 🚀 Funcionalidades
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.2-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-Migrations-CC0200?style=flat-square&logo=flyway&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-- **Autenticação:** login com autenticação JWT.
-- **Controle de acesso:** permissões diferentes para administradores e funcionários.
-- **Gestão de funcionários:** cadastro, consulta, edição e exclusão.
-- **Departamentos:** gerenciamento dos departamentos da empresa.
-- **Remuneração:** gerenciamento das informações de remuneração.
-- **Histórico de status:** registro das alterações de status dos funcionários.
-- **Dashboard:** visualização de indicadores, estatísticas e distribuição de funcionários.
-- **Perfil do usuário:** visualização das informações pessoais.
-- **Responsividade:** interface adaptável a diferentes tamanhos de tela.
+</div>
 
-## 🛠️ Tecnologias utilizadas
+---
 
-### Back-end
-- Java
-- Spring Boot
-- Spring Data JPA
-- Spring Security
-- JWT
-- Maven
+## Por que o StoreManager existe?
 
-### Front-end
-- HTML5
-- CSS3
-- JavaScript
+Gerenciar funcionários e informações administrativas pode se tornar uma tarefa complexa quando os dados estão espalhados em diferentes ferramentas e planilhas.
 
-### Banco de dados
-- PostgreSQL
-
-## 🏗️ Arquitetura
-
-![Dashboard JF Concept](./docs/arquitetura.png)
-
-## ⚙️ Como executar o projeto
-
-### Pré-requisitos
-
-- Java instalado
-- Maven
-- PostgreSQL
-- Navegador web
-
-### 1. Clone o repositório
-
-```bash
-git clone https://github.com/Jotaefii/store-manager.git
-```
-
-### 2. Configure o banco de dados
-
-Crie um banco de dados PostgreSQL e configure as credenciais no arquivo de variáveis de ambiente ou nas configurações da aplicação.
-
-### 3. Configure as variáveis de ambiente
-
-Adicione as configurações necessárias para conexão com o banco de dados e autenticação JWT.
-
-> Os nomes das variáveis devem corresponder aos utilizados no projeto.
-
-### 4. Execute o Back-end
-
-Na pasta do Back-end, execute:
-
-```bash
-./mvnw spring-boot:run
-```
-
-No Windows, você também pode utilizar:
-
-```bash
-mvnw.cmd spring-boot:run
-```
-
-### 5. Execute o Front-end
-
-Abra o arquivo HTML principal do Front-end por meio de um servidor local e verifique se a URL da API está configurada corretamente.
-
-## 📚 Aprendizados
-
-Durante o desenvolvimento deste projeto, pude praticar e aprofundar conhecimentos em:
-
-- Desenvolvimento de APIs REST com Spring Boot.
-- Integração entre Front-end e Back-end.
-- Persistência de dados com PostgreSQL e Spring Data JPA.
-- Autenticação e autorização com Spring Security e JWT.
-- Organização de responsabilidades utilizando Controllers, Services, Repositories e DTOs.
-- Construção de interfaces com HTML, CSS e JavaScript.
-- Desenvolvimento de layouts responsivos.
-
-## 🔮 Melhorias futuras
-
-Este projeto pode continuar evoluindo com novas funcionalidades e melhorias de interface, segurança e gerenciamento.
-
-## 👨‍💻 Autor
-
-Desenvolvido por **Jotaefi**.
-
-Projeto criado com o objetivo de praticar, aprender e evoluir no desenvolvimento de aplicações Full Stack.
+O StoreManager surgiu com o objetivo de simplificar esse processo, oferecendo um ambiente centralizado onde administradores podem organizar informações, acompanhar a situação dos colaboradores e gerenciar dados importantes da empresa
