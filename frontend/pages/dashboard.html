@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dashboard | StoreManager</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-logo">SM</div>
+          <span>StoreManager</span>
+        </div>
+
+        <nav class="sidebar-nav">
+          <span class="nav-section-title">MENU PRINCIPAL</span>
+
+          <a href="#" class="nav-link active">
+            <span class="nav-icon">▦</span>
+            Dashboard
+          </a>
+
+          <a href="#" class="nav-link">
+            <span class="nav-icon">♙</span>
+            Funcionários
+          </a>
+
+          <a href="#" class="nav-link">
+            <span class="nav-icon">▤</span>
+            Departamentos
+          </a>
+
+          <a href="#" class="nav-link">
+            <span class="nav-icon">▣</span>
+            Remunerações
+          </a>
+
+          <a href="#" class="nav-link">
+            <span class="nav-icon">◷</span>
+            Histórico de status
+          </a>
+        </nav>
+      </aside>
+
+      <!-- CONTEÚDO PRINCIPAL -->
+      <main class="main-content">
+        <!-- HEADER -->
+        <header class="dashboard-header">
+          <div class="welcome-message">
+            <h1>Bem-vindo de volta!</h1>
+            <p>Acompanhe o desempenho da sua empresa.</p>
+          </div>
+
+          <div class="header-actions">
+            <button class="icon-button" type="button" aria-label="Notificações">
+              ♧
+            </button>
+
+            <button
+              id="themeToggle"
+              class="icon-button"
+              type="button"
+              aria-label="Alternar tema"
+            >
+              ☀
+            </button>
+
+            <div class="user-menu">
+              <button
+                class="user-menu-trigger"
+                id="userMenuTrigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="userDropdown"
+              >
+                <div class="user-avatar">A</div>
+
+                <div class="user-info">
+                  <strong id="userName">Administrador</strong>
+                  <span>Administrador</span>
+                </div>
+
+                <span class="dropdown-arrow">⌄</span>
+              </button>
+
+              <div class="user-dropdown" id="userDropdown" hidden>
+                <a href="#" class="dropdown-item"> Meu perfil </a>
+
+                <div class="dropdown-divider"></div>
+
+                <button
+                  class="dropdown-item logout-item"
+                  id="logoutButton"
+                  type="button"
+                >
+                  Sair
+                </button>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- DASHBOARD -->
+        <section class="dashboard-overview">
+          <div class="section-heading">
+            <h2>Visão geral</h2>
+            <p>Confira os principais indicadores da empresa.</p>
+          </div>
+
+          <!-- CARDS -->
+          <div class="stats-grid">
+            <article class="stat-card">
+              <div class="stat-card-header">
+                <span>Total de funcionários</span>
+                <div class="stat-icon employees-icon">♟</div>
+              </div>
+              <h3 id="totalEmployees">0</h3>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-card-header">
+                <span>Departamentos</span>
+                <div class="stat-icon departments-icon">▤</div>
+              </div>
+              <h3 id="totalDepartments">0</h3>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-card-header">
+                <span>Folha salarial</span>
+                <div class="stat-icon payroll-icon">R$</div>
+              </div>
+              <h3 id="totalPayroll">R$ 0,00</h3>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-card-header">
+                <span>Funcionários ativos</span>
+                <div class="stat-icon active-icon">✓</div>
+              </div>
+              <h3 id="activeEmployees">0</h3>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-card-header">
+                <span>Em férias</span>
+                <div class="stat-icon vacation-icon">☀</div>
+              </div>
+              <h3 id="vacationEmployees">0</h3>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-card-header">
+                <span>Desligados</span>
+                <div class="stat-icon terminated-icon">↗</div>
+              </div>
+              <h3 id="terminatedEmployees">0</h3>
+            </article>
+          </div>
+        </section>
+
+        <!-- GRÁFICOS -->
+        <section class="charts-section">
+          <div class="section-heading">
+            <div>
+              <h2>Análises</h2>
+              <p>Acompanhe os dados e indicadores da empresa.</p>
+            </div>
+          </div>
+
+          <div class="charts-grid">
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h3>Funcionários por status</h3>
+                  <p>Distribuição dos colaboradores.</p>
+                </div>
+                <span class="chart-icon">◉</span>
+              </div>
+
+              <div class="chart-placeholder">Gráfico de funcionários</div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h3>Folha salarial por departamento</h3>
+                  <p>Distribuição das remunerações.</p>
+                </div>
+                <span class="chart-icon">▥</span>
+              </div>
+
+              <div class="chart-placeholder">Gráfico de remunerações</div>
+            </article>
+          </div>
+        </section>
+
+        <!-- FUNCIONÁRIOS RECENTES -->
+        <section class="recent-employees">
+          <div class="section-heading">
+            <div>
+              <h2>Funcionários recentes</h2>
+              <p>Confira os últimos funcionários cadastrados.</p>
+            </div>
+
+            <a href="#" class="view-all">Ver todos →</a>
+          </div>
+
+          <div class="recent-employees-card">
+            <div class="employee-table-wrapper">
+              <table class="employee-table">
+                <thead>
+                  <tr>
+                    <th>Funcionário</th>
+                    <th>Departamento</th>
+                    <th>Data de cadastro</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+
+                <tbody id="recentEmployeesList">
+                  <tr class="empty-state">
+                    <td colspan="4">
+                      <div class="empty-state-content">
+                        <span class="empty-state-icon">♙</span>
+                        <strong>Nenhum funcionário encontrado</strong>
+                        <p>Os funcionários cadastrados aparecerão aqui.</p>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/dashboard.js"></script>
+  </body>
+</html>
