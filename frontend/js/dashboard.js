@@ -78,3 +78,31 @@ logoutButton.addEventListener("click", () => {
 
     window.location.href = "login.html";
 });
+
+
+// Modal de cadastro de funcionário
+const employeeModal = document.getElementById("employeeModal");
+const addEmployeeButton = document.getElementById("addEmployeeButton");
+const closeEmployeeModal = document.getElementById("closeEmployeeModal");
+const cancelEmployeeModal = document.getElementById("cancelEmployeeModal");
+
+// Abrir modal
+if (addEmployeeButton && employeeModal) {
+    addEmployeeButton.addEventListener("click", () => {
+        employeeModal.hidden = false;
+    });
+}
+
+// Fechar modal pelo botão X
+if (closeEmployeeModal && employeeModal) {
+    closeEmployeeModal.addEventListener("click", () => {
+        employeeModal.hidden = true;
+    });
+}
+
+// Fechar modal pelo botão Cancelar
+if (cancelEmployeeModal && employeeModal) {
+    cancelEmployeeModal.addEventListener("click", () => {
+        employeeModal.hidden = true;
+    });
+}
