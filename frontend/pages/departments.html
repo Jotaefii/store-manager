@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR>
+  <head>
+    <meta charset=" UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="../css/dashboard.css" />
+<title>Departamentos | StoreManager</title>
+</head>
+
+<body>
+  <div class="dashboard-container">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo">SM</div>
+        <span>StoreManager</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <span class="nav-section-title">MENU PRINCIPAL</span>
+
+        <a href="dashboard.html" class="nav-link">
+          <span class="nav-icon">▦</span>
+          Dashboard
+        </a>
+
+        <a href="employees.html" class="nav-link">
+          <span class="nav-icon">♙</span>
+          Funcionários
+        </a>
+
+        <a href="departments.html" class="nav-link active">
+          <span class="nav-icon">▤</span>
+          Departamentos
+        </a>
+
+        <a href="#" class="nav-link">
+          <span class="nav-icon">▣</span>
+          Remunerações
+        </a>
+
+        <a href="#" class="nav-link">
+          <span class="nav-icon">◷</span>
+          Histórico de status
+        </a>
+      </nav>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main-content">
+      <!-- HEADER -->
+      <header class="dashboard-header">
+        <div class="welcome-message">
+          <h1>Departamentos</h1>
+          <p>Gerencie os departamentos da sua empresa.</p>
+        </div>
+
+        <div class="header-actions">
+          <button class="icon-button" type="button" aria-label="Notificações">
+            ♧
+          </button>
+
+          <button id="themeToggle" class="icon-button" type="button" aria-label="Alternar tema">
+            ☀
+          </button>
+
+          <div class="user-menu">
+            <button class="user-menu-trigger" id="userMenuTrigger" type="button" aria-expanded="false"
+              aria-controls="userDropdown">
+              <div class="user-avatar">A</div>
+
+              <div class="user-info">
+                <strong id="userName">Administrador</strong>
+                <span>Administrador</span>
+              </div>
+
+              <span class="dropdown-arrow">⌄</span>
+            </button>
+
+            <div class="user-dropdown" id="userDropdown" hidden>
+              <a href="#" class="dropdown-item">Meu perfil</a>
+
+              <div class="dropdown-divider"></div>
+
+              <button class="dropdown-item logout-item" id="logoutButton" type="button">
+                Sair
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="departments-section">
+        <div class="section-heading">
+          <h2>Gerenciamento de departamentos</h2>
+          <p>Visualize e gerencie os departamentos cadastrados.</p>
+        </div>
+      </section>
+
+      <section class="departments-section">
+
+        <div class="employees-toolbar">
+
+          <div class="search-box">
+            <input type="text" id="searchDepartment" placeholder="Buscar departamento..." />
+          </div>
+
+          <div class="toolbar-actions">
+            <button type="button" class="btn-primary" id="addDepartmentButton">
+              Novo departamento
+            </button>
+          </div>
+        </div>
+
+        <div class="employees-table-container">
+          <table class="employee-table">
+            <thead>
+              <tr>
+                <th>Departamento</th>
+                <th>Total de funcionários</th>
+                <th>Data de cadastro</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+
+            <tbody id="departmentsTableBody">
+              <tr>
+                <td colspan="4" class="empty-state">
+                  Nenhum departamento cadastrado.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </section>
+
+      <!-- MODAL DE DEPARTAMENTO -->
+      <div class="modal-overlay" id="departmentModal" hidden>
+
+        <div class="modal">
+
+          <div class="modal-header">
+            <h2>Novo departamento</h2>
+
+            <button type="button" class="modal-close" id="closeDepartmentModal">
+              &times;
+            </button>
+          </div>
+
+          <form id="departmentForm">
+
+            <div class="form-group">
+              <label for="departmentName">
+                Nome do departamento
+              </label>
+
+              <input type="text" id="departmentName" name="name" placeholder="Ex: Recursos Humanos" required />
+            </div>
+
+            <div class="modal-actions">
+
+              <button type="button" class="btn-secondary" id="cancelDepartmentModal">
+                Cancelar
+              </button>
+
+              <button type="submit" class="btn-primary">
+                Cadastrar
+              </button>
+
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="../js/dashboard.js"></script>
+</body>
+
+</html>

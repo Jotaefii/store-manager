@@ -1,4 +1,4 @@
-// PROTEÇÃO DO DASHBOARD
+// Proteção do dashboard
 const token = sessionStorage.getItem("token");
 const role = sessionStorage.getItem("role");
 
@@ -80,7 +80,7 @@ logoutButton.addEventListener("click", () => {
 });
 
 
-// Modal de cadastro de funcionário
+// MODAL DE FUNCIONARIO
 const employeeModal = document.getElementById("employeeModal");
 const addEmployeeButton = document.getElementById("addEmployeeButton");
 const closeEmployeeModal = document.getElementById("closeEmployeeModal");
@@ -104,5 +104,33 @@ if (closeEmployeeModal && employeeModal) {
 if (cancelEmployeeModal && employeeModal) {
     cancelEmployeeModal.addEventListener("click", () => {
         employeeModal.hidden = true;
+    });
+}
+
+// MODAL DE DEPARTAMENTOS
+
+const departmentModal = document.getElementById("departmentModal");
+const addDepartmentButton = document.getElementById("addDepartmentButton");
+const closeDepartmentModal = document.getElementById("closeDepartmentModal");
+const cancelDepartmentModal = document.getElementById("cancelDepartmentModal");
+
+// Abrir modal
+if (addDepartmentButton && departmentModal) {
+    addDepartmentButton.addEventListener("click", () => {
+        departmentModal.hidden = false;
+    });
+}
+
+// Fechar pelo botão X
+if (closeDepartmentModal && departmentModal) {
+    closeDepartmentModal.addEventListener("click", () => {
+        departmentModal.hidden = true;
+    });
+}
+
+// Fechar pelo botão Cancelar
+if (cancelDepartmentModal && departmentModal) {
+    cancelDepartmentModal.addEventListener("click", () => {
+        departmentModal.hidden = true;
     });
 }
