@@ -31,7 +31,8 @@ public class CardService {
                 card.getSalary(),
                 card.getFoodAid(),
                 card.getTransportationAid(),
-                card.getHealthAssistence()
+                card.getHealthAssistence(),
+                card.calculateTotal()
         );
     }
 
@@ -51,7 +52,8 @@ public class CardService {
             card.getSalary(),
             card.getFoodAid(),
             card.getTransportationAid(),
-            card.getHealthAssistence()
+            card.getHealthAssistence(),
+            card.calculateTotal()
     ));
 }
 
@@ -84,7 +86,8 @@ public class CardService {
                 card.getSalary(),
                 card.getFoodAid(),
                 card.getTransportationAid(),
-                card.getHealthAssistence()
+                card.getHealthAssistence(),
+                card.calculateTotal()
         );
     }
 }

@@ -36,4 +36,11 @@ public class CardsEntity {
     @OneToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "employee_id")
     private EmployeeEntity employee;
+
+    public BigDecimal calculateTotal() {
+        return salary
+                .add(foodAid)
+                .add(transportationAid)
+                .add(healthAssistence);
+    }
 }

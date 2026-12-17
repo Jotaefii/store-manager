@@ -8,6 +8,7 @@ public record CardResponseDTO(
         BigDecimal salary,
         BigDecimal foodAid,
         BigDecimal transportationAid,
-        BigDecimal healthAssistence
+        BigDecimal healthAssistence,
+        BigDecimal total
 ) {
 }
