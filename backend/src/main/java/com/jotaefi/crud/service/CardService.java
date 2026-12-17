@@ -90,4 +90,25 @@ public class CardService {
                 card.calculateTotal()
         );
     }
+
+    @Transactional(readOnly = true)
+    public Page<CardResponseDTO> findCardsByEmployeeName(String name, Pageable pageable) {
+        Pageable sortedPageable = PageRequest.of(
+                pageable.getPageNumber(),
+                pageable.getPageSize(),
+                Sort.by(Sort.Direction.ASC, "employee.user.name")
+        );
+
+        return cardRepository
+                .findByEmployeeUserNameContainingIgnoreCase(name, sortedPageable)
+                .map(c -> new CardResponseDTO(
+                        c.getId(),
+                        c.getEmployee().getUser().getName(),
+                        c.getSalary(),
+                        c.getFoodAid(),
+                        c.getTransportationAid(),
+                        c.getHealthAssistence(),
+                        c.calculateTotal()
+                ));
+    }
 }
