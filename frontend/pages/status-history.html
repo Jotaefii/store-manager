@@ -1,0 +1,161 @@
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Histórico de Status | StoreManager</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css" />
+  </head>
+
+  <body>
+    <div class="dashboard-container">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-logo">SM</div>
+          <span>StoreManager</span>
+        </div>
+
+        <nav class="sidebar-nav">
+          <span class="nav-section-title">MENU PRINCIPAL</span>
+
+          <a href="dashboard.html" class="nav-link">
+            <span class="nav-icon">▦</span>
+            Dashboard
+          </a>
+
+          <a href="employees.html" class="nav-link">
+            <span class="nav-icon">♙</span>
+            Funcionários
+          </a>
+
+          <a href="departments.html" class="nav-link">
+            <span class="nav-icon">▤</span>
+            Departamentos
+          </a>
+
+          <a href="remuneration.html" class="nav-link">
+            <span class="nav-icon">▣</span>
+            Remunerações
+          </a>
+
+          <a href="status-history.html" class="nav-link active">
+            <span class="nav-icon">◷</span>
+            Histórico de status
+          </a>
+        </nav>
+      </aside>
+
+      <!-- CONTEÚDO PRINCIPAL -->
+      <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+          <div class="welcome-message">
+            <h1>Histórico de status</h1>
+            <p>Acompanhe as alterações de status dos funcionários.</p>
+          </div>
+
+          <div class="header-actions">
+            
+            <button
+              id="themeToggle"
+              class="icon-button"
+              type="button"
+              aria-label="Alternar tema"
+            >
+              ☀
+            </button>
+
+            <div class="user-menu">
+              <button
+                class="user-menu-trigger"
+                id="userMenuTrigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="userDropdown"
+              >
+                <div class="user-avatar">A</div>
+
+                <div class="user-info">
+                  <strong id="userName">Administrador</strong>
+                  <span>Administrador</span>
+                </div>
+
+                <span class="dropdown-arrow">⌄</span>
+              </button>
+
+              <div class="user-dropdown" id="userDropdown" hidden>
+                <a href="#" class="dropdown-item">Meu perfil</a>
+
+                <div class="dropdown-divider"></div>
+
+                <button
+                  class="dropdown-item logout-item"
+                  id="logoutButton"
+                  type="button"
+                >
+                  Sair
+                </button>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- CONTEÚDO DO HISTÓRICO -->
+        <section class="employees-section">
+
+          <div class="section-heading">
+            <h2>Histórico de alterações</h2>
+            <p>
+              Visualize todas as mudanças de status realizadas
+              nos funcionários.
+            </p>
+          </div>
+
+          <!-- BUSCA -->
+          <div class="employees-toolbar">
+            <div class="search-box">
+              <i class="fas fa-search"></i>
+
+              <input
+                type="text"
+                id="searchStatusHistory"
+                placeholder="Buscar funcionário pelo nome..."
+              />
+            </div>
+          </div>
+
+          <!-- TABELA -->
+          <div class="employees-table-container">
+            <table class="employee-table">
+              <thead>
+                <tr>
+                  <th>Funcionário</th>
+                  <th>Status anterior</th>
+                  <th>Novo status</th>
+                  <th>Data da alteração</th>
+                </tr>
+              </thead>
+
+              <tbody id="statusHistoryTableBody">
+                <tr>
+                  <td colspan="5" class="empty-state">
+                    Nenhum histórico encontrado.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/dashboard.js"></script>
+  </body>
+</html>
